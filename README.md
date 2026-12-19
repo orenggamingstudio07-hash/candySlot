@@ -5,7 +5,7 @@ A full-stack 3D interactive Slot Casino game inspired by **Candy Crush Saga**, f
 - **Player 3D Casino Frontend**: React + Vite + Tailwind CSS + Three.js (`frontend/`)
 - **Casino Admin Ops Panel**: React + Vite + Tailwind CSS (`admin/`)
 
-Every subproject (`backend/`, `frontend/`, `admin/`) and the root directory includes `.env`, `.env.example`, and `.gitignore`.
+Every subproject (`backend/`, `frontend/`, `admin/`) includes `.env`, `.env.example`, and `.gitignore`, while the root directory includes `.gitignore`.
 
 ## Prerequisites
 - Java 21+ (tested with Java 25 LTS)
